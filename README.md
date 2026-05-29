@@ -112,10 +112,10 @@ git --version
 
 ```bash
 # Clone via HTTPS
-git clone https://github.com/Shivasai0105/secure-campus-portal.git
+git clone https://github.com/Shruthikodari/secure-campus-portal.git
 
 # Or clone via SSH
-git clone git@github.com:Shivasai0105/secure-campus-portal.git
+git clone git@github.com:Shruthikodari/secure-campus-portal.git
 
 # Navigate to project directory
 cd secure-campus-portal
@@ -505,20 +505,9 @@ lsof -ti:5000 | xargs kill -9
 cd frontend
 npm run build
 ```
-
-### Getting Help
-
-- 📧 Email: support@securecampusportal.com
-- 🐛 Issues: [GitHub Issues](https://github.com/Shivasai0105/secure-campus-portal/issues)
-- 💬 Discussions: [GitHub Discussions](https://github.com/Shivasai0105/secure-campus-portal/discussions)
-
 ## 📄 License
 
 This project is licensed under the ISC License - see the [LICENSE](LICENSE) file for details.
-
-## 👥 Authors
-
-- **Shivasai0105** - *Initial work* - [GitHub](https://github.com/Shivasai0105)
 
 ## 🙏 Acknowledgments
 
